@@ -104,10 +104,12 @@ http://127.0.0.1:5000
 
 **UMI KULSUM TEAM**
 
-| No. | Nama            | NIM        |
-| --- | --------------- | ---------- |
-| 1   | Fatimah Azzahra | 2522105080 |
-| 2   | Umi Kulsum      | 2522105024 |
+| No. | Nama                                | NIM        |
+| --- | ---------------                     | ---------- |
+| 1   | Fatimah Azzahra                     | 2522105080 |
+| 2   | Umi Kulsum                          | 2522105024 |
+| 3   | Mutiara Khanza Salsabila Hayoto     | 2522105027 |
+
 
 ---
 
